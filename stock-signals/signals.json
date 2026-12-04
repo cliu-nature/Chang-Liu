@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05 01:24 JST",
-  "generated_at": "2026-12-05T01:24:33+09:00",
+  "updated": "2026-12-05 02:57 JST",
+  "generated_at": "2026-12-05T02:57:01+09:00",
   "market_data_through": "2026-12-03 close",
   "expected_market_date": "2026-12-04",
   "market_status": "closed",
@@ -27,7 +27,7 @@
           "source": "query2.finance.yahoo.com",
           "validation": "error",
           "interval": "1d",
-          "http_age": "1",
+          "http_age": "0",
           "last_timestamp": "2026-12-04T09:00:00+09:00",
           "latest_bar": "2026-12-04",
           "error": "ValueError: Incomplete OHLCV: 2026-12-04"
@@ -45,7 +45,7 @@
           "source": "query1.finance.yahoo.com",
           "validation": "error",
           "interval": "1d",
-          "http_age": "2",
+          "http_age": "0",
           "last_timestamp": "2026-12-04T09:00:00+09:00",
           "latest_bar": "2026-12-04",
           "error": "ValueError: Incomplete OHLCV: 2026-12-04"
@@ -54,7 +54,7 @@
           "source": "query2.finance.yahoo.com",
           "validation": "error",
           "interval": "1d",
-          "http_age": "1",
+          "http_age": "0",
           "last_timestamp": "2026-12-04T09:00:00+09:00",
           "latest_bar": "2026-12-04",
           "error": "ValueError: Incomplete OHLCV: 2026-12-04"
