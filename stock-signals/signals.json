@@ -1,38 +1,70 @@
 {
-  "updated": "2026-12-05 16:38 JST",
-  "generated_at": "2026-12-05T16:38:43+09:00",
+  "updated": "2026-12-08 06:00 JST",
+  "generated_at": "2026-12-08T06:00:20+09:00",
   "market_data_through": "2026-12-04 close",
-  "expected_market_date": "2026-12-04",
-  "market_status": "closed",
-  "next_update_due_at": "2026-12-07T16:45:00+09:00",
-  "stale": false,
+  "expected_market_date": "2026-12-07",
+  "market_status": "pre_open",
+  "next_update_due_at": "2026-12-08T16:45:00+09:00",
+  "stale": true,
   "source": "yahoo_finance",
-  "source_data_lag_business_days": 0,
-  "pipeline_status": "ok",
-  "error": null,
+  "source_data_lag_business_days": 1,
+  "pipeline_status": "error",
+  "error": "Expected completed session 2026-12-07 unavailable for 9843.T, 6460.T",
   "diagnostics": {
-    "previous_market_date": "2026-12-03",
+    "previous_market_date": "2026-12-04",
     "symbols": {
       "9843.T": [
         {
           "source": "query1.finance.yahoo.com",
-          "validation": "ok",
+          "validation": "error",
           "interval": "1d",
-          "http_age": "0",
-          "last_timestamp": "2026-12-04T09:00:00+09:00",
-          "latest_bar": "2026-12-04",
-          "regular_market_time": "2026-12-04T15:30:00+09:00"
+          "http_age": "3",
+          "last_timestamp": "2026-12-07T09:00:00+09:00",
+          "latest_bar": "2026-12-07",
+          "error": "ValueError: Incomplete OHLCV: 2026-12-07"
+        },
+        {
+          "source": "query2.finance.yahoo.com",
+          "validation": "error",
+          "interval": "1d",
+          "http_age": "1",
+          "last_timestamp": "2026-12-07T09:00:00+09:00",
+          "latest_bar": "2026-12-07",
+          "error": "ValueError: Incomplete OHLCV: 2026-12-07"
+        },
+        {
+          "source": "finance.yahoo.co.jp",
+          "validation": "error",
+          "interval": "1d",
+          "fallback": "published_daily_history",
+          "error": "ValueError: Japanese history is missing required daily rows"
         }
       ],
       "6460.T": [
         {
           "source": "query1.finance.yahoo.com",
-          "validation": "ok",
+          "validation": "error",
           "interval": "1d",
           "http_age": "0",
-          "last_timestamp": "2026-12-04T09:00:00+09:00",
-          "latest_bar": "2026-12-04",
-          "regular_market_time": "2026-12-04T15:30:00+09:00"
+          "last_timestamp": "2026-12-07T09:00:00+09:00",
+          "latest_bar": "2026-12-07",
+          "error": "ValueError: Incomplete OHLCV: 2026-12-07"
+        },
+        {
+          "source": "query2.finance.yahoo.com",
+          "validation": "error",
+          "interval": "1d",
+          "http_age": "0",
+          "last_timestamp": "2026-12-07T09:00:00+09:00",
+          "latest_bar": "2026-12-07",
+          "error": "ValueError: Incomplete OHLCV: 2026-12-07"
+        },
+        {
+          "source": "finance.yahoo.co.jp",
+          "validation": "error",
+          "interval": "1d",
+          "fallback": "published_daily_history",
+          "error": "ValueError: Japanese history is missing required daily rows"
         }
       ]
     }
