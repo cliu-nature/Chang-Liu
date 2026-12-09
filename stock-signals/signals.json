@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-09 20:13 JST",
-  "generated_at": "2026-12-09T20:13:33+09:00",
+  "updated": "2026-12-10 07:45 JST",
+  "generated_at": "2026-12-10T07:45:05+09:00",
   "market_data_through": "2026-12-09 close",
   "expected_market_date": "2026-12-09",
-  "market_status": "closed",
+  "market_status": "pre_open",
   "next_update_due_at": "2026-12-10T16:45:00+09:00",
   "stale": false,
   "source": "yahoo_finance",
@@ -11,7 +11,7 @@
   "pipeline_status": "ok",
   "error": null,
   "diagnostics": {
-    "previous_market_date": "2026-12-08",
+    "previous_market_date": "2026-12-09",
     "symbols": {
       "9843.T": [
         {
