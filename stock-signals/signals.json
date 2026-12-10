@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-10 07:45 JST",
-  "generated_at": "2026-12-10T07:45:05+09:00",
+  "updated": "2026-12-10 09:05 JST",
+  "generated_at": "2026-12-10T09:05:25+09:00",
   "market_data_through": "2026-12-09 close",
   "expected_market_date": "2026-12-09",
-  "market_status": "pre_open",
+  "market_status": "trading_day",
   "next_update_due_at": "2026-12-10T16:45:00+09:00",
   "stale": false,
   "source": "yahoo_finance",
@@ -18,9 +18,10 @@
           "source": "query1.finance.yahoo.com",
           "validation": "ok",
           "interval": "1d",
-          "http_age": "0",
-          "last_timestamp": "2026-12-09T09:00:00+09:00",
+          "http_age": "1",
+          "last_timestamp": "2026-12-10T09:00:00+09:00",
           "latest_bar": "2026-12-09",
+          "excluded_unfinished_bar": "2026-12-10",
           "regular_market_time": "2026-12-09T15:30:00+09:00"
         }
       ],
@@ -30,8 +31,9 @@
           "validation": "ok",
           "interval": "1d",
           "http_age": "0",
-          "last_timestamp": "2026-12-09T09:00:00+09:00",
+          "last_timestamp": "2026-12-10T09:00:00+09:00",
           "latest_bar": "2026-12-09",
+          "excluded_unfinished_bar": "2026-12-10",
           "regular_market_time": "2026-12-09T15:30:00+09:00"
         }
       ]
