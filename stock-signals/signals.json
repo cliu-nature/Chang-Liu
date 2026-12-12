@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 09:49 JST",
-  "generated_at": "2026-12-12T09:49:28+09:00",
+  "updated": "2026-12-12 11:28 JST",
+  "generated_at": "2026-12-12T11:28:27+09:00",
   "market_data_through": "2026-12-11 close",
   "expected_market_date": "2026-12-11",
   "market_status": "closed",
@@ -18,7 +18,7 @@
           "source": "query1.finance.yahoo.com",
           "validation": "ok",
           "interval": "1d",
-          "http_age": "1",
+          "http_age": "0",
           "last_timestamp": "2026-12-11T09:00:00+09:00",
           "latest_bar": "2026-12-11",
           "regular_market_time": "2026-12-11T15:30:00+09:00"
