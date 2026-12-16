@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-16 20:43 JST",
-  "generated_at": "2026-12-16T20:43:17+09:00",
+  "updated": "2026-12-17 03:22 JST",
+  "generated_at": "2026-12-17T03:22:47+09:00",
   "market_data_through": "2026-12-16 close",
   "expected_market_date": "2026-12-16",
-  "market_status": "closed",
+  "market_status": "pre_open",
   "next_update_due_at": "2026-12-17T16:45:00+09:00",
   "stale": false,
   "source": "yahoo_finance",
@@ -11,28 +11,66 @@
   "pipeline_status": "ok",
   "error": null,
   "diagnostics": {
-    "previous_market_date": "2026-12-15",
+    "previous_market_date": "2026-12-16",
     "symbols": {
       "9843.T": [
         {
           "source": "query1.finance.yahoo.com",
-          "validation": "ok",
+          "validation": "error",
           "interval": "1d",
-          "http_age": "1",
+          "http_age": "0",
           "last_timestamp": "2026-12-16T09:00:00+09:00",
           "latest_bar": "2026-12-16",
-          "regular_market_time": "2026-12-16T15:30:00+09:00"
+          "error": "ValueError: Incomplete OHLCV: 2026-12-16"
+        },
+        {
+          "source": "query2.finance.yahoo.com",
+          "validation": "error",
+          "interval": "1d",
+          "http_age": "0",
+          "last_timestamp": "2026-12-16T09:00:00+09:00",
+          "latest_bar": "2026-12-16",
+          "error": "ValueError: Incomplete OHLCV: 2026-12-16"
+        },
+        {
+          "source": "finance.yahoo.co.jp",
+          "validation": "ok",
+          "interval": "1d",
+          "fallback": "published_daily_history",
+          "last_timestamp": "2026-12-16T09:00:00+09:00",
+          "latest_bar": "2026-12-16",
+          "regular_market_time": "2026-12-16T15:30:00+09:00",
+          "matched_prior_session": "2026-12-15"
         }
       ],
       "6460.T": [
         {
           "source": "query1.finance.yahoo.com",
-          "validation": "ok",
+          "validation": "error",
           "interval": "1d",
           "http_age": "1",
           "last_timestamp": "2026-12-16T09:00:00+09:00",
           "latest_bar": "2026-12-16",
-          "regular_market_time": "2026-12-16T15:30:00+09:00"
+          "error": "ValueError: Incomplete OHLCV: 2026-12-16"
+        },
+        {
+          "source": "query2.finance.yahoo.com",
+          "validation": "error",
+          "interval": "1d",
+          "http_age": "0",
+          "last_timestamp": "2026-12-16T09:00:00+09:00",
+          "latest_bar": "2026-12-16",
+          "error": "ValueError: Incomplete OHLCV: 2026-12-16"
+        },
+        {
+          "source": "finance.yahoo.co.jp",
+          "validation": "ok",
+          "interval": "1d",
+          "fallback": "published_daily_history",
+          "last_timestamp": "2026-12-16T09:00:00+09:00",
+          "latest_bar": "2026-12-16",
+          "regular_market_time": "2026-12-16T15:30:00+09:00",
+          "matched_prior_session": "2026-12-15"
         }
       ]
     }
