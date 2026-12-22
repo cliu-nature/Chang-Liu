@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-22 15:40 JST",
-  "generated_at": "2026-12-22T15:40:10+09:00",
-  "market_data_through": "2026-12-21 close",
+  "updated": "2026-12-23 00:17 JST",
+  "generated_at": "2026-12-23T00:17:36+09:00",
+  "market_data_through": "2026-12-22 close",
   "expected_market_date": "2026-12-22",
-  "market_status": "closed",
+  "market_status": "pre_open",
   "next_update_due_at": "2026-12-23T16:45:00+09:00",
-  "stale": true,
+  "stale": false,
   "source": "yahoo_finance",
-  "source_data_lag_business_days": 1,
-  "pipeline_status": "error",
-  "error": "Expected completed session 2026-12-22 unavailable for 9843.T, 6460.T",
+  "source_data_lag_business_days": 0,
+  "pipeline_status": "ok",
+  "error": null,
   "diagnostics": {
     "previous_market_date": "2026-12-21",
     "symbols": {
@@ -21,8 +21,37 @@
           "http_age": "1",
           "last_timestamp": "2026-12-22T09:00:00+09:00",
           "latest_bar": "2026-12-22",
-          "regular_market_time": "2026-12-22T15:24:58+09:00",
-          "error": "ValueError: Yahoo quote has no completed-session timestamp"
+          "error": "ValueError: Incomplete OHLCV: 2026-12-22"
+        },
+        {
+          "source": "query2.finance.yahoo.com",
+          "validation": "error",
+          "interval": "1d",
+          "http_age": "0",
+          "last_timestamp": "2026-12-22T09:00:00+09:00",
+          "latest_bar": "2026-12-22",
+          "error": "ValueError: Incomplete OHLCV: 2026-12-22"
+        },
+        {
+          "source": "finance.yahoo.co.jp",
+          "validation": "ok",
+          "interval": "1d",
+          "fallback": "published_daily_history",
+          "last_timestamp": "2026-12-22T09:00:00+09:00",
+          "latest_bar": "2026-12-22",
+          "regular_market_time": "2026-12-22T15:30:00+09:00",
+          "matched_prior_session": "2026-12-21"
+        }
+      ],
+      "6460.T": [
+        {
+          "source": "query1.finance.yahoo.com",
+          "validation": "error",
+          "interval": "1d",
+          "http_age": "2",
+          "last_timestamp": "2026-12-22T09:00:00+09:00",
+          "latest_bar": "2026-12-22",
+          "error": "ValueError: Incomplete OHLCV: 2026-12-22"
         },
         {
           "source": "query2.finance.yahoo.com",
@@ -31,30 +60,17 @@
           "http_age": "1",
           "last_timestamp": "2026-12-22T09:00:00+09:00",
           "latest_bar": "2026-12-22",
-          "regular_market_time": "2026-12-22T15:24:58+09:00",
-          "error": "ValueError: Yahoo quote has no completed-session timestamp"
-        }
-      ],
-      "6460.T": [
-        {
-          "source": "query1.finance.yahoo.com",
-          "validation": "error",
-          "interval": "1d",
-          "http_age": "0",
-          "last_timestamp": "2026-12-22T09:00:00+09:00",
-          "latest_bar": "2026-12-22",
-          "regular_market_time": "2026-12-22T15:24:59+09:00",
-          "error": "ValueError: Yahoo quote has no completed-session timestamp"
+          "error": "ValueError: Incomplete OHLCV: 2026-12-22"
         },
         {
-          "source": "query2.finance.yahoo.com",
-          "validation": "error",
+          "source": "finance.yahoo.co.jp",
+          "validation": "ok",
           "interval": "1d",
-          "http_age": "0",
+          "fallback": "published_daily_history",
           "last_timestamp": "2026-12-22T09:00:00+09:00",
           "latest_bar": "2026-12-22",
-          "regular_market_time": "2026-12-22T15:24:59+09:00",
-          "error": "ValueError: Yahoo quote has no completed-session timestamp"
+          "regular_market_time": "2026-12-22T15:30:00+09:00",
+          "matched_prior_session": "2026-12-21"
         }
       ]
     }
@@ -68,15 +84,15 @@
       "position": "+300",
       "trigger": "收盘 加仓 >¥3,776 · 减仓 <¥3,257",
       "invalid": "Kijun ¥3,516.5",
-      "rationale": "2026-12-21 closed at ¥3,302 in a mixed/range regime with no high-conviction breakout or breakdown.",
+      "rationale": "2026-12-22 closed at ¥3,286 in a mixed/range regime with no high-conviction breakout or breakdown.",
       "strength": "C",
-      "close": 3302.0,
+      "close": 3286.0,
       "tenkan": 3422.5,
       "kijun": 3516.5,
       "cloud_top": 3337.25,
       "cloud_bottom": 3201.5,
-      "volume_ratio_20d": 0.66,
-      "data_as_of": "2026-12-21",
+      "volume_ratio_20d": 0.73,
+      "data_as_of": "2026-12-22",
       "weekly_plan_through": null,
       "prior_20_session_high": 3776.0,
       "prior_20_session_low": 3257.0,
@@ -90,7 +106,7 @@
       "analyst_fresh": false,
       "analyst_as_of": "2026-11-16",
       "analyst_target_price": 3310,
-      "analyst_target_upside_pct": 0.2,
+      "analyst_target_upside_pct": 0.7,
       "analyst_revision_momentum": "POSITIVE",
       "analyst_buy_count": 4,
       "analyst_neutral_count": 7,
@@ -104,17 +120,17 @@
       "position": "WATCH",
       "trigger": "Short: close < ¥3,050",
       "invalid": "Kijun watch ¥3,284.5",
-      "rationale": "2026-12-21 closed at ¥3,211. No confirmed short entry; watch for a daily close below ¥3,050 (prior 20-session low, Tenkan and Kijun).",
+      "rationale": "2026-12-22 closed at ¥3,221. No confirmed short entry; watch for a daily close below ¥3,050 (prior 20-session low, Tenkan and Kijun).",
       "strength": "B",
-      "close": 3211.0,
+      "close": 3221.0,
       "tenkan": 3216.5,
       "kijun": 3284.5,
       "cloud_top": 3334.25,
       "cloud_bottom": 3232.5,
       "volume_ratio_20d": 0.49,
-      "data_as_of": "2026-12-21",
+      "data_as_of": "2026-12-22",
       "weekly_plan_through": null,
-      "prior_20_session_high": 3515.0,
+      "prior_20_session_high": 3502.0,
       "prior_20_session_low": 3050.0,
       "add_above": null,
       "reduce_below": null,
@@ -126,7 +142,7 @@
       "analyst_fresh": false,
       "analyst_as_of": "2026-11-16",
       "analyst_target_price": 3560,
-      "analyst_target_upside_pct": 10.9,
+      "analyst_target_upside_pct": 10.5,
       "analyst_revision_momentum": "POSITIVE",
       "analyst_buy_count": 10,
       "analyst_neutral_count": 4,
