@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25 00:06 JST",
-  "generated_at": "2026-12-25T00:06:34+09:00",
+  "updated": "2026-12-25 01:29 JST",
+  "generated_at": "2026-12-25T01:29:33+09:00",
   "market_data_through": "2026-12-24 close",
   "expected_market_date": "2026-12-24",
   "market_status": "pre_open",
@@ -11,7 +11,7 @@
   "pipeline_status": "ok",
   "error": null,
   "diagnostics": {
-    "previous_market_date": "2026-12-23",
+    "previous_market_date": "2026-12-24",
     "symbols": {
       "9843.T": [
         {
